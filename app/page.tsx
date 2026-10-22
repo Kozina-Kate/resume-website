@@ -18,9 +18,9 @@ const skills = [
     tools: ['HTML5', 'CSS3', 'JavaScript', 'TypeScript'],
   },
   {
-    group: 'UI development',
-    title: 'Интерфейсы',
-    tools: ['React', 'Redux', 'Starlight', 'Astro'],
+    group: 'Frameworks & state',
+    title: 'Фреймворки и состояние',
+    tools: ['React', 'Redux Toolkit', 'Starlight', 'Astro'],
   },
   {
     group: 'Tooling',
