@@ -20,12 +20,12 @@ const skills = [
   {
     group: 'UI development',
     title: 'Интерфейсы',
-    tools: ['React'],
+    tools: ['React', 'Redux', 'Starlight', 'Astro'],
   },
   {
     group: 'Tooling',
     title: 'Сборка и пакеты',
-    tools: ['Vite', 'npm'],
+    tools: ['Vite', 'Webpack', 'npm'],
   },
   {
     group: 'Version control',
@@ -50,7 +50,7 @@ const skills = [
   {
     group: 'Workflow',
     title: 'Техменеджмент и AI',
-    tools: ['Atlassian Jira', 'Claude Code', 'Cursor', 'Codex'],
+    tools: ['Atlassian Jira', 'Яндекс Трекер' 'Claude Code', 'Cursor', 'Codex'],
   },
 ];
 
