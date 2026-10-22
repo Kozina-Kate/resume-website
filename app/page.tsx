@@ -50,7 +50,7 @@ const skills = [
   {
     group: 'Workflow',
     title: 'Техменеджмент и AI',
-    tools: ['Atlassian Jira', 'Яндекс Трекер' 'Claude Code', 'Cursor', 'Codex'],
+    tools: ['Atlassian Jira', 'Яндекс Трекер', 'Claude Code', 'Cursor', 'Codex'],
   },
 ];
 
