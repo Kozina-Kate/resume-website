@@ -20,7 +20,7 @@ const skills = [
   {
     group: 'Frameworks & state',
     title: 'Фреймворки и состояние',
-    tools: ['React', 'Redux Toolkit', 'Starlight', 'Astro'],
+    tools: ['React', 'Redux Toolkit', 'Vue 3', 'Pinia', 'Starlight', 'Astro'],
   },
   {
     group: 'Tooling',
@@ -60,7 +60,7 @@ const jobs = [
     duration: '3 года и 7 месяцев',
     company: 'Яндекс Практикум',
     role: 'Фронтенд-разработчик',
-    intro: 'Разрабатывала страницы, интерфейсы, проектировала и запускала пользовательские решения, автоматизировала процессы. Вела задачи от постановки и выбора технических средств до релиза и дальнейшего масштабирования.',
+    intro: 'Разрабатывала страницы, интерфейсы, сервисы, проектировала и запускала решения под ключ, автоматизировала процессы. Вела задачи от постановки и выбора технических средств до релиза и дальнейшего масштабирования.',
     sections: [
       {
         title: 'Разработка',
@@ -219,6 +219,11 @@ const projects = [
     href: 'https://github.com/Kozina-Kate/resume-website',
     description: 'Адаптивное одностраничное резюме с\u00A0навыками, опытом, пет-проектами, рекомендациями, образованием и\u00A0контактами. Интерфейс разработан на\u00A0React и\u00A0TypeScript с\u00A0использованием Vinext и\u00A0Tailwind CSS, а\u00A0версия для\u00A0GitHub Pages собирается как\u00A0статический сайт.',
   },
+  {
+    title: 'Обёртка для интернет-маркетингового сервиса Keitaro',
+    href: 'https://github.com/Kozina-Kate/keitaro-campaign-manager',
+    description: 'Веб-приложение для\u00A0создания кампаний и\u00A0управления офферами в\u00A0Keitaro (по\u00A0ссылке лежит демо-профиль с\u00A0базой данных SQLite, для\u00A0продового профиля используется PostgreSQL). ',
+  }
 ];
 
 function SectionHeading({ number, title, text }: { number: string; title: string; text: string }) {
@@ -244,10 +249,10 @@ export default function Home() {
           <p className="hero-role">Frontend Developer · Product Engineer</p>
           <div className="hero-summary">
             <ul>
-            <li>· 5+ лет опыта в Яндексе и Wargaming.</li>
-            <li>· Специализируюсь на JavaScript, TypeScript и React: продуктовые страницы, лендинги, веб-приложения.</li>
-            <li>· 350+ страниц в проде.</li>
-            <li>· Также разрабатываю внутренние сервисы для автоматизации процессов.</li>
+            <li>· 5+ лет опыта в Яндексе и Wargaming</li>
+            <li>· Специализируюсь на JavaScript, TypeScript, Vue 3, React</li>
+            <li>· Cайты разной сложности, SPA, вспомогательные сервисы, автоматизация процессов.</li>
+            <li>· 350+ страниц в проде</li>
             <li>· Применяю AI для ускорения работы на всех этапах.</li>
             </ul>
           </div>
@@ -283,9 +288,9 @@ export default function Home() {
 
       <section className="content-section skills-section" id="skills">
         <SectionHeading
-          number="01 / Инструменты"
+          number="01 / Стек"
           title="Мои навыки"
-          text="Ключевые фронтенд-технологии, процессы, бэкенд и AI-инструменты."
+          text="Ключевые технологии, процессы и инструменты."
         />
         <div className="skills-grid">
           {skills.map((skill, index) => (
