@@ -278,7 +278,7 @@ export default function Home() {
           <div className="portrait-grid" aria-hidden="true" />
           <div className="portrait-placeholder portrait-photo">
             <img
-              src="images/public/images/kozina-kate-photo.jpg"
+              src="images/kozina-kate-photo.jpg"
               alt="Портрет Екатерины Козиной"
             />
           </div>
