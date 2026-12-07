@@ -212,6 +212,9 @@ const projects = [
     href: 'https://github.com/Kozina-Kate/resume-website',
     description: 'Адаптивное одностраничное резюме с\u00A0навыками, опытом, пет-проектами, рекомендациями, образованием и\u00A0контактами. Интерфейс разработан на\u00A0React и\u00A0TypeScript с\u00A0использованием Vinext и\u00A0Tailwind CSS, а\u00A0версия для\u00A0GitHub Pages собирается как\u00A0статический сайт.',
   },
+];
+
+const freelanceProjects = [
   {
     title: 'Обёртка для интернет-маркетингового сервиса Keitaro',
     href: 'https://github.com/Kozina-Kate/keitaro-campaign-manager',
@@ -226,6 +229,29 @@ function SectionHeading({ number, title, text }: { number: string; title: string
       <h2>{title}</h2>
       <p className="section-lead">{text}</p>
     </div>
+  );
+}
+
+function ProjectList({ items }: { items: typeof projects }) {
+  return (
+    <NonBreakingText>
+      <div className="projects-list">
+        {items.map((project) => (
+          <a
+            className="project"
+            href={project.href}
+            target="_blank"
+            rel="noreferrer"
+            key={project.href}
+            aria-label={`${project.title} — открыть репозиторий на GitHub`}
+          >
+            <h3>{project.title}</h3>
+            <p>{project.description}</p>
+            <ArrowUpRight aria-hidden="true" />
+          </a>
+        ))}
+      </div>
+    </NonBreakingText>
   );
 }
 
@@ -352,33 +378,29 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="content-section projects-section" id="projects">
+      <section className="content-section freelance-section" id="freelance">
         <SectionHeading
-          number="03 / Пет-проекты"
-          title={'Личные проекты на\u00A0GitHub'}
-          text={'Здесь я\u00A0отвечаю за\u00A0идеи, интерфейс, техническую реализацию\u00A0— в\u00A0общем, за\u00A0всё.'}
+          number="03 / Фриланс"
+          title="Фриланс-проекты"
+          text="Веб-приложения, разработанные под задачи заказчиков."
         />
-        <div className="projects-list">
-          {projects.map((project) => (
-            <a
-              className="project"
-              href={project.href}
-              target="_blank"
-              rel="noreferrer"
-              key={project.href}
-              aria-label={`${project.title} — открыть репозиторий на GitHub`}
-            >
-              <h3>{project.title}</h3>
-              <p>{project.description}</p>
-              <ArrowUpRight aria-hidden="true" />
-            </a>
-          ))}
+        <ProjectList items={freelanceProjects} />
+      </section>
+
+      <section className="projects-section" id="projects">
+        <div className="content-section projects-inner">
+          <SectionHeading
+            number="04 / Пет-проекты"
+            title={'Личные проекты на\u00A0GitHub'}
+            text={'Здесь я\u00A0отвечаю за\u00A0идеи, интерфейс, техническую реализацию\u00A0— в\u00A0общем, за\u00A0всё.'}
+          />
+          <ProjectList items={projects} />
         </div>
       </section>
 
       <section className="content-section recommendations-section" id="recommendations">
         <SectionHeading
-          number="04 / Рекомендации"
+          number="05 / Рекомендации"
           title="Что говорят коллеги"
           text="Отзывы коллег и заказчиков, с которыми вместе запускали продукты, кампании и новые направления."
         />
@@ -410,7 +432,7 @@ export default function Home() {
       <section className="education-section" id="education">
         <div className="education-inner">
           <SectionHeading
-            number="05 / Образование"
+            number="06 / Образование"
             title="Продолжаю развиваться"
             text="Я люблю учиться и периодически прохожу курсы, чтобы актуализировать и систематизировать знания. Если подходящего курса нет, создаю собственный (см. мои пет-проекты)."
           />

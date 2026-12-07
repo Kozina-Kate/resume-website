@@ -8,6 +8,7 @@ import { AnimatedLogo } from '@/components/animated-logo';
 const navigationItems = [
   { href: '#skills', label: 'Навыки' },
   { href: '#experience', label: 'Опыт' },
+  { href: '#freelance', label: 'Фриланс' },
   { href: '#projects', label: 'Пет-проекты' },
   { href: '#recommendations', label: 'Отзывы' },
   { href: '#education', label: 'Образование' },
