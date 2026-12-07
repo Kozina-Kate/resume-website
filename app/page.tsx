@@ -13,44 +13,34 @@ export const dynamic = 'force-static';
 
 const skills = [
   {
-    group: 'Frontend core',
-    title: 'Основы фронтенда',
-    tools: ['HTML5', 'CSS3', 'JavaScript', 'TypeScript'],
+    group: 'Languages',
+    title: 'Языки программирования',
+    tools: ['JavaScript', 'TypeScript', 'Python', 'SQL'],
   },
   {
-    group: 'Frameworks & state',
-    title: 'Фреймворки и состояние',
-    tools: ['React', 'Redux Toolkit', 'Vue 3', 'Pinia', 'Starlight', 'Astro'],
+    group: 'Backend & data',
+    title: 'Бэкенд и базы данных',
+    tools: ['Node.js', 'Django', 'Django REST Framework', 'Django ORM', 'REST API', 'PostgreSQL', 'SQLite'],
   },
   {
-    group: 'Tooling',
-    title: 'Сборка и пакеты',
-    tools: ['Vite', 'Webpack', 'npm'],
+    group: 'Interfaces & state',
+    title: 'Интерфейсы и состояние',
+    tools: ['HTML5', 'CSS3', 'React', 'Redux Toolkit', 'Vue 3', 'Pinia'],
   },
   {
-    group: 'Version control',
-    title: 'Контроль версий',
-    tools: ['Git', 'GitHub'],
+    group: 'Frameworks & rendering',
+    title: 'Веб-фреймворки и рендеринг',
+    tools: ['Next.js', 'Nuxt', 'Astro', 'Starlight', 'SSG/ISR'],
   },
   {
-    group: 'Product delivery',
-    title: 'Продуктовая разработка',
-    tools: ['Feature Flags', 'A/B testing', 'CMS'],
+    group: 'Tooling & quality',
+    title: 'Инструменты и качество разработки',
+    tools: ['Vite', 'Webpack', 'npm', 'pip', 'Docker', 'Git', 'GitHub', 'Тестирование', 'CI/CD'],
   },
   {
-    group: 'Backend',
-    title: 'Бэкенд',
-    tools: ['Node.js', 'Django'],
-  },
-  {
-    group: 'Data',
-    title: 'Базы данных',
-    tools: ['PostgreSQL', 'SQLite'],
-  },
-  {
-    group: 'Workflow',
-    title: 'Техменеджмент и AI',
-    tools: ['Atlassian Jira', 'Яндекс Трекер', 'Claude Code', 'Cursor', 'Codex'],
+    group: 'Workflow & AI',
+    title: 'Управление разработкой и AI',
+    tools: ['Atlassian Jira', 'Яндекс Трекер', 'Claude Code', 'Cursor', 'Codex', 'Написание скиллов', 'Делегирование задач субагентам'],
   },
 ];
 
@@ -294,7 +284,7 @@ export default function Home() {
         />
         <div className="skills-grid">
           {skills.map((skill, index) => (
-            <article className={`skill-card skill-card-${(index % 4) + 1}`} key={skill.group}>
+            <article className={`skill-card skill-card-${(index % 3) + 1}`} key={skill.group}>
               <div className="skill-topline"><span>{skill.group}</span><span>0{index + 1}</span></div>
               <h3>{skill.title}</h3>
               <ul className="skill-tools" aria-label={`Инструменты: ${skill.title}`}>
