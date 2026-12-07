@@ -1,6 +1,7 @@
 import {
   ArrowDownRight,
   ArrowUpRight,
+  ChevronDown,
   Quote,
   Sparkles,
 } from 'lucide-react';
@@ -309,36 +310,43 @@ export default function Home() {
           />
           <div className="jobs-list">
             {jobs.map((job, index) => (
-              <article className="job" key={`${job.company}-${index}`}>
-                <div className="job-meta">
-                  <span>{job.period}</span>
-                  <strong>{job.duration}</strong>
-                </div>
-                <div className="job-main">
-                  <p className="job-company">{job.company}</p>
-                  <h3>{job.role}</h3>
-                  {job.intro && <p className="job-intro">{job.intro}</p>}
-                  <div className="job-sections">
-                    {job.sections.map((section) => (
-                      <section className="job-section" key={section.title}>
-                        <div className="job-section-heading">
-                          <h4>{section.title}</h4>
-                          {'note' in section && section.note && <p>{section.note}</p>}
-                        </div>
-                        <ul>{section.duties.map((duty, dutyIndex) => <li key={`${section.title}-${dutyIndex}`}><span>{duty}</span></li>)}</ul>
-                      </section>
+              <details className="job" key={`${job.company}-${index}`}>
+                <summary className="job-summary">
+                  <span className="job-meta">
+                    <span>{job.period}</span>
+                    <strong className="job-duration">{job.duration}</strong>
+                  </span>
+                  <h3 className="job-heading">
+                    <span className="job-company">{job.company}</span>
+                    <span className="job-role">{job.role}</span>
+                  </h3>
+                  <ChevronDown className="job-toggle" aria-hidden="true" />
+                </summary>
+                <div className="job-content">
+                  <div className="job-main">
+                    {job.intro && <p className="job-intro">{job.intro}</p>}
+                    <div className="job-sections">
+                      {job.sections.map((section) => (
+                        <section className="job-section" key={section.title}>
+                          <div className="job-section-heading">
+                            <h4>{section.title}</h4>
+                            {'note' in section && section.note && <p>{section.note}</p>}
+                          </div>
+                          <ul>{section.duties.map((duty, dutyIndex) => <li key={`${section.title}-${dutyIndex}`}><span>{duty}</span></li>)}</ul>
+                        </section>
+                      ))}
+                    </div>
+                  </div>
+                  <div className="job-highlights">
+                    {job.highlights.map((highlight) => (
+                      <div className="achievement" key={highlight}>
+                        <Sparkles />
+                        <p><span>Ключевой результат</span>{highlight}</p>
+                      </div>
                     ))}
                   </div>
                 </div>
-                <div className="job-highlights">
-                  {job.highlights.map((highlight) => (
-                    <div className="achievement" key={highlight}>
-                      <Sparkles />
-                      <p><span>Ключевой результат</span>{highlight}</p>
-                    </div>
-                  ))}
-                </div>
-              </article>
+              </details>
             ))}
           </div>
         </div>
