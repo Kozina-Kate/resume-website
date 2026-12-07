@@ -9,6 +9,7 @@ import {
 import { ContactMenu } from '@/components/contact-menu';
 import { NonBreakingText } from '@/components/non-breaking-text';
 import { SiteHeader } from '@/components/site-header';
+import { ReviewText } from '@/components/review-text';
 import Image from 'next/image';
 
 export const dynamic = 'force-static';
@@ -389,9 +390,9 @@ export default function Home() {
                 <Quote aria-hidden="true" />
                 <span>{review.relation}</span>
               </div>
-              <div className="testimonial-copy">
+              <ReviewText author={review.author}>
                 {review.text.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
-              </div>
+              </ReviewText>
               <div className="testimonial-author">
                 <span className="testimonial-avatar">{review.initials}</span>
                 <span>
