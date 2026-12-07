@@ -3,6 +3,7 @@
 import type { CSSProperties } from 'react';
 import { useState } from 'react';
 import { PawPrint } from 'lucide-react';
+import Image from 'next/image';
 
 const pawTrail = [
   { x: 42, y: -6, delay: 0, rotate: 39, tone: 'cyan' },
@@ -25,11 +26,13 @@ export function AnimatedLogo() {
       aria-label={'Запустить анимацию с\u00A0неоновыми кошачьими лапками'}
       onClick={() => setBurstId((current) => current + 1)}
     >
-      <img
+      <Image
         src="images/ekaterina-kozina-logo.png"
         alt=""
-        width="180"
-        height="180"
+        width={180}
+        height={180}
+        unoptimized
+        preload
         draggable="false"
       />
       {burstId > 0 && (
@@ -39,12 +42,14 @@ export function AnimatedLogo() {
               className={`logo-paw logo-paw-${paw.tone}`}
               key={`${burstId}-${index}`}
               strokeWidth={2.2}
-              style={{
-                '--paw-x': `${paw.x}px`,
-                '--paw-y': `${paw.y}px`,
-                '--paw-delay': `${paw.delay}ms`,
-                '--paw-rotate': `${paw.rotate}deg`,
-              } as CSSProperties}
+              style={
+                {
+                  '--paw-x': `${paw.x}px`,
+                  '--paw-y': `${paw.y}px`,
+                  '--paw-delay': `${paw.delay}ms`,
+                  '--paw-rotate': `${paw.rotate}deg`,
+                } as CSSProperties
+              }
             />
           ))}
         </span>

@@ -8,6 +8,7 @@ import {
 import { ContactMenu } from '@/components/contact-menu';
 import { NonBreakingText } from '@/components/non-breaking-text';
 import { SiteHeader } from '@/components/site-header';
+import Image from 'next/image';
 
 export const dynamic = 'force-static';
 
@@ -267,9 +268,13 @@ export default function Home() {
         <div className="portrait-wrap">
           <div className="portrait-grid" aria-hidden="true" />
           <div className="portrait-placeholder portrait-photo">
-            <img
+            <Image
               src="images/kozina-kate-photo.jpg"
               alt="Портрет Екатерины Козиной"
+              width={852}
+              height={1280}
+              unoptimized
+              preload
             />
           </div>
           <p className="portrait-note">Санкт-Петербург · готова к удалённой работе</p>
