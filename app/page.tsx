@@ -239,11 +239,10 @@ export default function Home() {
         <div className="hero-copy">
           <p className="eyebrow">Открыта к интересным проектам</p>
           <h1>Екатерина<br />Козина<span>.</span></h1>
-          <p className="hero-role">Frontend Developer · Product Engineer</p>
+          <p className="hero-role">Разработчик полного цикла · Fullstack Developer</p>
           <div className="hero-summary">
             <ul>
             <li>· 5+ лет опыта в Яндексе и Wargaming</li>
-            <li>· Специализируюсь на JavaScript, TypeScript, Vue 3, React</li>
             <li>· Cайты разной сложности, SPA, сервисы, автоматизация процессов</li>
             <li>· 350+ страниц в проде</li>
             <li>· Применяю AI для ускорения работы</li>
