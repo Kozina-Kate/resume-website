@@ -52,6 +52,7 @@ const jobs = [
     period: 'Март 2023 — Сентябрь 2026',
     duration: '3 года и 7 месяцев',
     company: 'Яндекс Практикум',
+    logo: { src: 'images/companies/yandex-practicum.svg', width: 32, height: 33, variant: 'practicum' },
     role: 'Фронтенд-разработчик',
     intro: 'Разрабатывала страницы, интерфейсы, сервисы, проектировала и запускала решения под ключ, автоматизировала процессы.',
     sections: [
@@ -99,6 +100,7 @@ const jobs = [
     period: 'Март 2021 — декабрь 2022',
     duration: '1 год и 10 месяцев',
     company: 'Lesta Games',
+    logo: { src: 'images/companies/lesta-games.svg', width: 210, height: 68, variant: 'lesta' },
     role: 'Веб-разработчик',
     intro: 'Wargaming — международная GameDev-компания, в 2022 году реструктурированная в Lesta Games. Работала в распределённой международной команде; все процессы и документация велись на английском языке.',
     sections: [
@@ -343,8 +345,20 @@ export default function Home() {
                     <strong className="job-duration">{job.duration}</strong>
                   </span>
                   <h3 className="job-heading">
-                    <span className="job-company">{job.company}</span>
-                    <span className="job-role">{job.role}</span>
+                    <span className="job-logo" aria-hidden="true">
+                      <Image
+                        className={`job-logo-image job-logo-${job.logo.variant}`}
+                        src={job.logo.src}
+                        alt=""
+                        width={job.logo.width}
+                        height={job.logo.height}
+                        unoptimized
+                      />
+                    </span>
+                    <span className="job-heading-copy">
+                      <span className="job-company">{job.company}</span>
+                      <span className="job-role">{job.role}</span>
+                    </span>
                   </h3>
                   <ChevronDown className="job-toggle" aria-hidden="true" />
                 </summary>

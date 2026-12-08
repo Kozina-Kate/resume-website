@@ -1,0 +1,14 @@
+Company logos selected and approved on 2026-12-08.
+Original SVG artwork retained without recoloring, cropping or rasterization.
+
+yandex-practicum.svg
+Source: https://code.s3.yandex.net/main-page-v5/practicum.svg
+Used by the official Yandex Practicum blog: https://practicum.yandex.ru/blog/
+
+lesta-games.svg
+Source: https://dezigma.com/files/logos/lesta-games/icon.svg
+Catalog: https://dezigma.com/logos/lesta-games/
+The catalog attributes this Cyrillic logo to https://lesta.games/.
+The official Lesta website was unreachable when the asset was downloaded.
+
+Trademarks belong to the respective companies. Used to identify employers.
